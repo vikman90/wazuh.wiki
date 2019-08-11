@@ -1,3 +1,7 @@
+This document will guide you to install the needed software to build Wazuh.
+
+For a complete software installation by operating system, see [[Prepare development environment]].
+
 ## Build tools
 
 We will need the GNU C Compiler (_gcc_) and the GNU Make tool (_make_).
