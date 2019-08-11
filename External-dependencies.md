@@ -1,11 +1,6 @@
-This document will guide you to install the needed software to build Wazuh.
-
 ## Build tools
 
-We will two applications:
-
-- GNU C Compiler (_gcc_)
-- GNU Make tool (_make_)
+We will need the GNU C Compiler (_gcc_) and the GNU Make tool (_make_).
 
 ### Install on Debian
 
