@@ -1,5 +1,7 @@
 This page shows the steps we need to follow in order to prepare a development environment to build Wazuh.
 
+See [[External dependencies]] for a more detailed description of each dependency.
+
 ## Debian 10+ / Ubuntu 18.10+
 
     apt-get update
