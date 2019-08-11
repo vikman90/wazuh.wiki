@@ -1,26 +1,24 @@
-# Build tools
+## Build tools
 
 We will need the GNU C Compiler (_gcc_) and the GNU Make tool (_make_).
 
-## Install
-
-### Debian
+### Install on Debian
 
     apt-get install -y gcc make
 
-### CentOS
+### Install on CentOS
 
     yum install -y gcc make
 
-### macOS
+### Install on macOS
 
     CI= /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-### FreeBSD
+### Install on FreeBSD
 
     pkg install -y gcc gmake
 
-# cJSON
+## cJSON library
 
 This library helps parsing and building JSON strings.
 
@@ -39,13 +37,12 @@ It's used by:
 
 https://github.com/DaveGamble/cJSON
 
-## Install
 
-### Debian 10+ and Ubuntu 18.10+
+### Install on Debian 10+ and Ubuntu 18.10+
 
     apt-get install -y libcjson-dev
 
-### Older Debian / Ubuntu
+### Install on Older Debian / Ubuntu
 
     apt-get install -y curl
     curl -OL https://github.com/DaveGamble/cJSON/archive/v1.7.12.tar.gz
@@ -53,7 +50,7 @@ https://github.com/DaveGamble/cJSON
     cd cJSON-1.7.12
     make && make install
 
-### Centos
+### Install on Centos
 
     yum install -y curl
     curl -OL https://github.com/DaveGamble/cJSON/archive/v1.7.12.tar.gz
@@ -61,15 +58,15 @@ https://github.com/DaveGamble/cJSON
     cd cJSON-1.7.12
     make && make install
 
-### macOS
+### Install on macOS
 
     brew install cjson
 
-### FreeBSD
+### Install on FreeBSD
 
     pkg install -y libcjson
 
-# OpenSSL
+## OpenSSL library
 
 OpenSSL is an support library for SSL that includes encryption tools.
 
@@ -86,17 +83,15 @@ OpenSSL is an support library for SSL that includes encryption tools.
 
 https://www.openssl.org
 
-## Install
-
-### Debian and Ubuntu
+### Install on Debian and Ubuntu
 
     apt-get install -y libssl-dev
 
-### CentOS
+### Install on CentOS
 
     yum install -y openssl-devel
 
-# LibYAML
+## LibYAML
 
 This is a support library to parse YAML strings.
 
@@ -109,16 +104,14 @@ This is a support library to parse YAML strings.
 
 https://github.com/yaml/libyaml
 
-## Install
-
-### Debian and Ubuntu
+### Install on Debian and Ubuntu
 
     apt-get install -y libyaml-dev
 
-### CentOS
+### Install on CentOS
 
     yum install -y libyaml-devel
 
-### FreeBSD
+### Install on FreeBSD
 
     pkg install -y libyaml
